@@ -14,14 +14,17 @@
 - **Python:** Beginner
 - **Linux and Bash:** Coursework practice
 - **Git and GitHub:** Coursework practice
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for a proposed six-semester plan.
+- **Web development:** Beginner; freeCodeCamp Cat Photo App completed, Cafe Menu workshop in progress
+- **DSA:** Early practice; two accepted LeetCode problems
+- **Databases:** Starting level
 
 ## Progress Tracker
 
-See [PROGRESS.md](./PROGRESS.md) for coding-platform progress. Only verified activity is recorded there.
+See [PROGRESS.md](./PROGRESS.md) for coding-platform progress. Completed items are separated from targets in the roadmap.
+
+## Learning Roadmap
+
+The personalized six-semester plan and its starting-level estimates are in [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md).
 
 ## Connect
 

@@ -1,11 +1,18 @@
-# Progress Tracker
+# Coding Progress
 
-Last updated: 2026-11-28
+Only completed work is listed here. Future targets are in [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md).
 
-| Platform | Profile | Verified progress |
-| --- | --- | --- |
-| HackerRank | [HackerRank profile](https://www.hackerrank.com/profile/h2601010079) | Solved “Say Hello, World! With Python,” “Python If-Else,” and “Arithmetic Operators.” Passed the Python (Basic) Skills Certification Test. Certificate photo uploaded to the CSE lab repository. |
-| LeetCode | [princesharma28](https://leetcode.com/u/princesharma28/) | Two Sum (#1) and Palindrome Number (#9) accepted. Editorial not completed. |
-| freeCodeCamp | https://www.freecodecamp.org/princesharma28 | Build a Curriculum Outline workshop completed. Build a Cat Photo App completed (42/42 steps). Design a Cafe Menu: first 10 steps completed. |
+| Platform / activity | Verified progress | Status | Date |
+| --- | --- | --- | --- |
+| HackerRank | Python (Basic) certificate; solved “Say Hello, World!”, “Python If-Else”, and “Arithmetic Operators” | Completed | 28 Nov 2026 |
+| LeetCode | Two Sum and Palindrome Number accepted; profile shows 2 solved | Completed to date | 28 Nov 2026 |
+| freeCodeCamp | Cat Photo App workshop (42 steps) | Completed | 28 Nov 2026 |
+| freeCodeCamp | Design a Cafe Menu workshop, step 10 of 89 | In progress | 28 Nov 2026 |
+| GitHub | CSE lab and developer portfolio repositories set up | Completed to date | 28 Nov 2026 |
 
-Note: HackerRank account graduation year is set to 2030.
+## Profiles
+
+- [HackerRank](https://www.hackerrank.com/profile/h2601010079)
+- [LeetCode](https://leetcode.com/u/princesharma28/)
+- [freeCodeCamp](https://www.freecodecamp.org/princesharma28)
+- [GitHub](https://github.com/princesharma28)
