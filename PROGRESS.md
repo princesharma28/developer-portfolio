@@ -1,7 +1,11 @@
 # Progress Tracker
 
-No coding-platform accounts or completed-problem counts have been provided for this portfolio yet. Add entries only after verifying them.
+Last updated: 2026-11-28
 
-| Platform | Username | Verified progress | Last updated |
-| --- | --- | --- | --- |
-| Not recorded | Not recorded | Not tracked yet | Not recorded |
+| Platform | Profile | Verified progress |
+| --- | --- | --- |
+| HackerRank | Profile URL not recorded | Solved “Say Hello, World! With Python,” “Python If-Else,” and “Arithmetic Operators.” Passed the Python (Basic) Skills Certification Test. Certificate photo uploaded to the CSE lab repository. |
+| LeetCode | [princesharma28](https://leetcode.com/u/princesharma28/) | Two Sum (#1) and Palindrome Number (#9) accepted. Editorial not completed. |
+| freeCodeCamp | Profile URL not recorded | Build a Curriculum Outline workshop completed. Build a Cat Photo App completed (42/42 steps). Design a Cafe Menu: first 10 steps completed. |
+
+Note: HackerRank account graduation year is set to 2030.
